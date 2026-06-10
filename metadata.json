@@ -1,0 +1,6 @@
+{
+  "name": "수작업팩토리 AI 자동 견적 시스템",
+  "description": "수작업 대행 및 물류 포장 공정의 고객 문의를 AI가 분석하여 단위시간당생산량(UPH)과 숙련도별 시급을 연동한 투명하고 정밀한 수작업 견적서를 실시간으로 산출하는 자동화 시스템입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
